@@ -9,7 +9,7 @@ const Work = () => (
     <br />
     <div className="gallery">
       {WORK.map(item => (
-        <figure className="tile" tabIndex={0} key={item.title}>
+        <figure className="tile" key={item.title}>
           <Img src={item.src} alt={`${item.title} creative concept`} />
           <figcaption>
             <b>{item.title}</b>
