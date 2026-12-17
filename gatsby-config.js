@@ -12,8 +12,8 @@ module.exports = {
     description:
       "Zenlemo builds business websites, manages social media, designs creatives and supports Meta ads for small businesses and startups.",
     siteUrl: "https://zenlemo.com",
-    whatsapp: "910000000000",
-    email: "hello@example.com",
+    whatsapp: "918910568863",
+    email: "business.zenlemo@gmail.com",
   },
   plugins: [],
 }
