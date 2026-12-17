@@ -1,0 +1,26 @@
+{
+  "name": "zenlemo-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zenlemo - websites and social media marketing for small businesses. Static Gatsby site, no backend.",
+  "author": "Zenlemo",
+  "license": "UNLICENSED",
+  "scripts": {
+    "develop": "gatsby develop",
+    "start": "gatsby develop",
+    "build": "gatsby build",
+    "serve": "gatsby serve",
+    "clean": "gatsby clean"
+  },
+  "dependencies": {
+    "gatsby": "^5.14.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1"
+  }
+}
