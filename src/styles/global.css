@@ -1,5 +1,5 @@
 
-:root{--o:#F5F2ED;--t:#82B4AA;--c:#1A1A1A;--p:#F6B89E;--y:#FFD166;--d:'Bricolage Grotesque',sans-serif}
+:root{--wa-bottom:80px;--o:#F5F2ED;--t:#82B4AA;--c:#1A1A1A;--p:#F6B89E;--y:#FFD166;--d:'Bricolage Grotesque',sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{background:var(--o);color:var(--c);font:16px/1.6 Figtree,sans-serif;overflow-x:hidden}
 h1,h2,h3,h4,.price{font-family:var(--d);line-height:1.08;letter-spacing:-.02em}
@@ -42,7 +42,7 @@ figure{position:relative;overflow:hidden;border-radius:16px}figcaption{padding:1
 details{border-bottom:1px solid var(--c);padding:16px 0;max-width:800px}summary{cursor:pointer;font-weight:600;font-size:1.1rem}details p{padding-top:8px}
 form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.full{grid-column:1/-1}input,select,textarea{width:100%;font:inherit;padding:11px;border:1px solid var(--c);border-radius:10px;background:var(--o);color:var(--c)}fieldset{border:0}.chip{display:inline-block;border:1px solid var(--t);border-radius:30px;padding:5px 12px;margin:4px}.chip input{width:auto}
 footer{background:var(--c);color:var(--o);display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between}
-.wa{position:fixed;right:16px;bottom:16px;z-index:8;background:var(--y);border-color:var(--y);color:var(--c)}
+.wa{position:fixed;right:16px;bottom:var(--wa-bottom);z-index:8;background:var(--y);border-color:var(--y);color:var(--c)}
 @media(max-width:900px){section,footer{padding-top:60px;padding-bottom:60px}.hero,.split,.svc,.packs{grid-template-columns:1fr}.svc:nth-of-type(even)>div:first-child{order:0}.who,.steps{grid-template-columns:1fr 1fr}.why{columns:2}.tile,.tile:nth-child(n){grid-column:span 12}
 #burger{display:block;background:none;border:1px solid var(--c);border-radius:8px;padding:6px 12px;font:inherit;color:var(--c)}#menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--o);flex-direction:column;padding:20px}#menu.open{display:flex}}
 @media(max-width:520px){h1{font-size:2.4rem}.hero{padding-top:12px}.lead{font-size:1rem}.stage{height:350px}.stage .post b{font-size:.85rem}.stage .screen h4{font-size:.75rem}.visual{padding:12px}.svc ul,.why{columns:1}form,.steps{grid-template-columns:1fr}.post{padding:8px}.post b{font-size:.95rem}}
