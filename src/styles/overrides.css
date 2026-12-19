@@ -1,0 +1,14 @@
+/**
+ * Local overrides.
+ *
+ * global.css is lifted from the design reference as-is, so anything changed
+ * here would be lost if that file is regenerated. Site-specific corrections
+ * belong in this file, which is loaded after it.
+ */
+
+/* Netlify's "Powered by Netlify" badge is fixed flush to the bottom-right and
+   is about 197x64. The reference put the back-to-top button at bottom:20px,
+   which lands underneath it. Lift it clear, leaving a 16px gap. */
+#toTop {
+  bottom: 80px;
+}

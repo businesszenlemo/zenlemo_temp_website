@@ -1,6 +1,6 @@
 /**
- * Zenlemo - static marketing site.
- * No backend: the enquiry form hands off to the visitor's email client or WhatsApp.
+ * ZenLemo - static marketing site.
+ * No backend: the enquiry form posts to Netlify Forms.
  *
  * EDIT CONTACT DETAILS HERE
  *   whatsapp: country code + number, digits only (no +, no spaces)
@@ -8,9 +8,9 @@
  */
 module.exports = {
   siteMetadata: {
-    title: "Zenlemo | Websites and Social Media Marketing for Small Businesses",
+    title: "Digital Marketing for Small Businesses in India | ZenLemo",
     description:
-      "Zenlemo builds business websites, manages social media, designs creatives and supports Meta ads for small businesses and startups.",
+      "ZenLemo helps Indian small businesses get found and chosen: websites from \u20B94,999, social media packages, Meta & Google Ads, local SEO. No lock-in.",
     siteUrl: "https://zenlemo.com",
     whatsapp: "918910568863",
     email: "business.zenlemo@gmail.com",

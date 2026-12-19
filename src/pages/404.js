@@ -3,13 +3,15 @@ import Layout from "../components/Layout"
 import Seo from "../components/Seo"
 
 const NotFoundPage = () => (
-  <Layout>
-    <section>
-      <h1>Page not found</h1>
-      <p>Sorry, that page does not exist. Everything lives on the home page.</p>
-      <div className="btns">
-        <a className="btn" href="/">
-          Back to Zenlemo
+  <Layout path="/404/">
+    <section className="view">
+      <div className="wrap" style={{ padding: "120px 0 80px", textAlign: "center" }}>
+        <h1>Page not found</h1>
+        <p style={{ maxWidth: "52ch", margin: "16px auto 28px" }}>
+          Sorry, that page does not exist. It may have moved, or the link may be out of date.
+        </p>
+        <a className="btn btn-teal" href="/">
+          Back to home
         </a>
       </div>
     </section>
@@ -18,4 +20,4 @@ const NotFoundPage = () => (
 
 export default NotFoundPage
 
-export const Head = () => <Seo title="Page not found | Zenlemo" />
+export const Head = () => <Seo title="Page not found | ZenLemo" path="/404/" />
