@@ -4,6 +4,9 @@ Static marketing site for Zenlemo, built with **Gatsby 5**. Frontend only: there
 is no backend, no database and no server-side code. `gatsby build` produces a
 folder of plain HTML, CSS and JS that can be dropped on any static host.
 
+45 routes: home, services, pricing, contact, five service pages, a blog index
+and 35 blog articles.
+
 ## Requirements
 
 - Node.js 18 or newer (developed on Node 25)
@@ -23,68 +26,75 @@ npm run develop     # http://localhost:8000
 | `npm run serve`   | Serves the built `public/` at `http://localhost:9000`     |
 | `npm run clean`   | Clears the `.cache/` and `public/` folders                |
 
-## Editing the site
+## How pages are built
 
-**Contact details** - `gatsby-config.js`, under `siteMetadata`:
+The design was handed over as a single HTML file with a hash router. Each of
+its routes is stored here as one JSON file in `src/data/pages/`:
 
-```js
-whatsapp: "910000000000",   // country code + number, digits only
-email: "hello@example.com",
+```json
+{ "route": "pricing", "path": "/pricing/", "title": "...", "html": "..." }
 ```
 
-These drive the floating WhatsApp button, the "Chat on WhatsApp" links and both
-enquiry-form submit buttons.
+`gatsby-node.js` reads that folder and builds one page per file through
+`src/templates/Page.js`, which injects the markup and wraps it in the shared
+chrome. **Adding a route means adding a JSON file** - no other change needed.
+Blog articles flatten their slash, so `blog/qr-menu-for-restaurants` is stored
+as `blog--qr-menu-for-restaurants.json`.
 
-**All copy and imagery** - `src/data/content.js`. Headings, service lists,
-packages, FAQs, gallery items and form options are plain arrays and objects, so
-wording can be changed without touching any component.
+## Editing the site
 
-**Styling** - `src/styles/global.css`. The palette lives in the `:root` block at
-the top:
+**Contact details** - `gatsby-config.js`, under `siteMetadata`. These feed the
+document head; the address shown in the header, footer and contact page lives
+in `src/components/Header.js`, `Footer.js` and the contact page's JSON.
 
-| Variable | Colour    | Used for              |
-| -------- | --------- | --------------------- |
-| `--o`    | `#F5F2ED` | page background       |
-| `--t`    | `#82B4AA` | teal accents          |
-| `--c`    | `#1A1A1A` | text and buttons      |
-| `--p`    | `#F6B89E` | peach accents         |
-| `--y`    | `#FFD166` | yellow highlights     |
+**Copy** - the relevant file in `src/data/pages/`. The `html` field is the page
+body, so wording can be changed there directly.
+
+**Styling** - `src/styles/global.css` is lifted from the design reference
+as-is. Put local corrections in **`src/styles/overrides.css`** instead, which
+loads after it; anything added to `global.css` would be lost if that file is
+regenerated from the reference. The palette is the `:root` block at the top of
+`global.css` (`--paper`, `--ink`, `--teal`, `--peach`, `--yellow`, ...).
+
+**Images** - `static/images/`, copied to the site root verbatim and referenced
+as `/images/<name>.webp`.
 
 ## Project structure
 
 ```
+gatsby-node.js     Builds one page per JSON file in src/data/pages
 src/
-  components/    One component per page section, plus small shared pieces
-  context/       Shares the enquiry form's service checkboxes with the page
-  data/          All site copy and image URLs
-  hooks/         useSiteMetadata - reads contact details from gatsby-config
-  images/        Logo (imported, so webpack fingerprints it)
-  pages/         index.js (the whole site) and 404.js
-  styles/        global.css
-static/          Files copied verbatim to the site root, e.g. favicon.png
+  components/      Layout, Header, Footer, Seo
+  data/pages/      One JSON file per route: path, title and page markup
+  hooks/           useZenMotion (animation and interaction, ported from the
+                   reference), useEnquiryForm (Netlify Forms), useSiteMetadata
+  pages/           404.js only; every other route comes from gatsby-node.js
+  styles/          global.css (lifted from the reference) + overrides.css
+  templates/       Page.js, the template every route is built with
+static/            Copied verbatim to the site root: favicon.png, images/
 ```
 
 ## How the enquiry form works
 
-With no backend, the form composes the enquiry in the browser and hands it over:
+The contact page's form posts to **Netlify Forms**. It carries `data-netlify`,
+a `form-name` hidden input and a honeypot, so Netlify registers the form at
+deploy time and records submissions under the name `enquiry`. The POST itself
+is in `src/hooks/useEnquiryForm.js`.
 
-- **Send by email** opens the visitor's mail client with a pre-filled `mailto:`
-- **Send on WhatsApp** opens `wa.me` with the enquiry as the message text
+Submissions appear in the Netlify dashboard under **Forms**. Nothing is stored
+by the site itself.
 
-Nothing is stored or transmitted by the site itself. The "Choose <package>"
-buttons tick the matching service checkbox before the page jumps to the form.
-
-## Photography
-
-Section imagery is loaded from Unsplash by URL. Any image that fails to load
-falls back to a flat teal block, so the layout never breaks. Swap the photo IDs
-in `src/data/content.js` for real client photography before launch.
+Links such as "Choose this plan" pass `?plan=` and `?message=` to
+`/contact/`, which pre-fills the matching fields.
 
 ## Deploying
 
 `npm run build` writes everything to `public/`. Upload that folder to any static
 host (Netlify, Vercel, Cloudflare Pages, GitHub Pages, or plain shared hosting).
 No Node runtime is needed in production.
+
+Pushing to `main` triggers a Netlify deploy, which spends build credits, so
+batch changes rather than pushing one at a time.
 
 ## A note on dependencies
 
