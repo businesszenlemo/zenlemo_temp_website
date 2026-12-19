@@ -12,3 +12,13 @@
 #toTop {
   bottom: 80px;
 }
+
+/* The reference hid the "Home" nav link below 980px to stop the bar crowding,
+   with `.nav-links a[href="#/home"]`. Rewriting the hash routes to real paths
+   turned that href into "/", so the rule stopped matching and Home reappeared
+   between 821px (where the whole bar collapses) and 980px. Re-key it. */
+@media (max-width: 980px) {
+  .nav-links a[href="/"] {
+    display: none;
+  }
+}
