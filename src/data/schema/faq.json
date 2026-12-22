@@ -1,0 +1,70 @@
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How much does digital marketing cost for a small business?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "With ZenLemo, a business website starts at ₹4,999 one-time and managed social media at ₹4,999/month. Our complete Business Growth 360 plan is ₹9,999/month. Advertising management starts at ₹2,999/month plus your ad spend, which is paid directly to Meta or Google from your own account."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a long-term contract or lock-in?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. All monthly plans are month-to-month. You can pause or cancel with notice at any time — we would rather earn your renewal through visible work than hold you to a contract."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What do you need from us to get started?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Very little. Photos or short videos from your phone, your price list or menu, and fifteen minutes for the initial audit call. We handle design, copy, scheduling and reporting from there, and everything is shared for your approval before publishing."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How quickly will we see results?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A website can be live in about seven days, and consistent posting typically improves profile visits and enquiries within the first four to eight weeks. Paid ads can generate enquiries sooner. We report weekly so you can see progress honestly rather than rely on promises."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do you work with businesses outside Kolkata, Ranchi and Bengaluru?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Those are our home markets, but all services are delivered remotely and we work with businesses across India. Communication is available in English, Hindi and Bengali."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who owns the website, content and ad accounts?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You do. Your domain, website, social profiles and ad accounts are set up in your name, and all content we create for you is yours to keep — whether or not you continue with us."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is included in the free digital audit?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A 15-minute review of your website, Instagram/Facebook presence and Google Business Profile, with a short list of practical improvements and a recommended plan matched to your budget. There is no obligation to proceed."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can you create content in Hindi or Bengali?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Captions, posters and video scripts can be produced in English, Hindi or Bengali — or a natural mix — depending on what your customers respond to best."
+   }
+  }
+ ]
+}

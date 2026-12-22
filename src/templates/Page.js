@@ -19,5 +19,10 @@ const Page = ({ pageContext }) => {
 export default Page
 
 export const Head = ({ pageContext }) => (
-  <Seo title={pageContext.title} description={pageContext.description} path={pageContext.pagePath} />
+  <Seo
+    title={pageContext.title}
+    description={pageContext.description}
+    path={pageContext.pagePath}
+    schema={pageContext.schema}
+  />
 )

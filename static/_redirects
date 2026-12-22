@@ -1,0 +1,5 @@
+# The old hash routes became anchors on real pages when the site was rebuilt.
+# Send the old paths to the right section, not just the top of the page.
+/industries/   /#industries      301
+/process/      /#process         301
+/faq/          /pricing/#faq     301

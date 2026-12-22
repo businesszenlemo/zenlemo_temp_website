@@ -1,0 +1,112 @@
+{
+ "/website-design/": {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Website Design",
+  "provider": {
+   "@type": "ProfessionalService",
+   "name": "ZenLemo",
+   "url": "https://zenlemo.com/"
+  },
+  "areaServed": [
+   "India",
+   "Worldwide"
+  ],
+  "offers": {
+   "@type": "Offer",
+   "price": "4999",
+   "priceCurrency": "INR",
+   "url": "https://zenlemo.com/website-design/"
+  },
+  "description": "A fast, mobile-friendly website that makes your business look established and turns visitors into WhatsApp and call enquiries — without agency-sized bills.",
+  "url": "https://zenlemo.com/website-design/"
+ },
+ "/social-media-marketing/": {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Social Media Marketing",
+  "provider": {
+   "@type": "ProfessionalService",
+   "name": "ZenLemo",
+   "url": "https://zenlemo.com/"
+  },
+  "areaServed": [
+   "India",
+   "Worldwide"
+  ],
+  "offers": {
+   "@type": "Offer",
+   "price": "4999",
+   "priceCurrency": "INR",
+   "url": "https://zenlemo.com/social-media-marketing/"
+  },
+  "description": "Regular, professional Instagram and Facebook posting done for you — designs, captions, reels and a simple weekly report — at a published price a small…",
+  "url": "https://zenlemo.com/social-media-marketing/"
+ },
+ "/meta-ads-management/": {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Meta Ads Management",
+  "provider": {
+   "@type": "ProfessionalService",
+   "name": "ZenLemo",
+   "url": "https://zenlemo.com/"
+  },
+  "areaServed": [
+   "India",
+   "Worldwide"
+  ],
+  "offers": {
+   "@type": "Offer",
+   "price": "2999",
+   "priceCurrency": "INR",
+   "url": "https://zenlemo.com/meta-ads-management/"
+  },
+  "description": "Facebook and Instagram ads that bring calls, WhatsApp messages and orders — managed for a flat, published fee, with your ad spend paid directly to Meta.",
+  "url": "https://zenlemo.com/meta-ads-management/"
+ },
+ "/google-ads-management/": {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Google Ads Management",
+  "provider": {
+   "@type": "ProfessionalService",
+   "name": "ZenLemo",
+   "url": "https://zenlemo.com/"
+  },
+  "areaServed": [
+   "India",
+   "Worldwide"
+  ],
+  "offers": {
+   "@type": "Offer",
+   "price": "4999",
+   "priceCurrency": "INR",
+   "url": "https://zenlemo.com/google-ads-management/"
+  },
+  "description": "Appear at the top of Google when nearby customers search for what you sell — with campaigns built, monitored and reported in plain language.",
+  "url": "https://zenlemo.com/google-ads-management/"
+ },
+ "/local-seo/": {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Local SEO and Google Business Profile Setup",
+  "provider": {
+   "@type": "ProfessionalService",
+   "name": "ZenLemo",
+   "url": "https://zenlemo.com/"
+  },
+  "areaServed": [
+   "India",
+   "Worldwide"
+  ],
+  "offers": {
+   "@type": "Offer",
+   "price": "1999",
+   "priceCurrency": "INR",
+   "url": "https://zenlemo.com/local-seo/"
+  },
+  "description": "When customers search \"near me\", Google shows a map first. We set up and optimise your Google Business Profile so your business is the one they call.",
+  "url": "https://zenlemo.com/local-seo/"
+ }
+}

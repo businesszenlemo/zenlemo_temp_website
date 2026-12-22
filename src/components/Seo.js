@@ -6,7 +6,7 @@ import { useSiteMetadata } from "../hooks/useSiteMetadata"
  * and the no-JS fallback are carried over from the reference so the page is
  * never left invisible when animations cannot run.
  */
-const Seo = ({ title, description, path = "/", children }) => {
+const Seo = ({ title, description, path = "/", schema = [], children }) => {
   const defaults = useSiteMetadata()
   const seo = {
     title: title || defaults.title,
@@ -30,6 +30,7 @@ const Seo = ({ title, description, path = "/", children }) => {
       <meta name="twitter:title" content={seo.title} />
       <meta name="twitter:description" content={seo.description} />
       <meta name="theme-color" content="#1A1A1A" />
+      <meta name="google-site-verification" content="HXAMVn1yCSMvwHkhADVWrxojKZ9vd4OIG9KdUGFMxfc" />
       <link rel="icon" type="image/png" href="/favicon.png" />
 
       <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -51,6 +52,13 @@ const Seo = ({ title, description, path = "/", children }) => {
           {"#preloader{display:none!important}.reveal{opacity:1!important;transform:none!important}"}
         </style>
       </noscript>
+      {schema.map((block, i) => (
+        <script
+          key={i}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(block) }}
+        />
+      ))}
       {children}
     </>
   )
